@@ -1,10 +1,8 @@
-# oma-space-launch
+# Space Launch for Omarchy
 
-An Omarchy bar-widget plugin that shows a persistent countdown to the next SpaceX launch in the
-top bar, with a click-to-open detail panel — following the same pattern as Omarchy's built-in
-Clock and Weather widgets.
-The panel includes a webcast or launch-page link and the next launch's status when relevant.
-See [`PRODUCT.md`](PRODUCT.md) for behavior and [`DESIGN.md`](DESIGN.md) for panel and keyboard details.
+See how long until the next SpaceX launch right in your [Omarchy](https://omarchy.org/) desktop bar. Click the countdown to see the launch time in your time zone, the rocket, the mission, and the launch site.
+
+The panel also shows upcoming flights and links to the webcast or launch page. It uses public schedule data and saves a local copy, so opening the panel doesn’t trigger a new request each time.
 
 ![Space Launch panel](preview.png)
 
@@ -35,6 +33,10 @@ rm -rf "${XDG_CACHE_HOME:-$HOME/.cache}/oma-space-launch"   # optional: cached l
 Launch responses are limited to 1 MiB before parsing, and each cached text field has a byte limit.
 The final cache is limited to 64 KiB. Existing caches have the same read limit, including after an upgrade.
 Oversized caches are ignored and refetched. Rejected API responses leave the previous cache in place.
+
+## How it works
+
+The [fetch script](scripts/fetch-launches.sh) downloads and checks the schedule. [Model.js](Model.js) prepares the data for the interface. See [PRODUCT.md](PRODUCT.md) for countdown behavior and [DESIGN.md](DESIGN.md) for the panel layout and keyboard controls.
 
 ## License
 
