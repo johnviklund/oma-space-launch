@@ -45,7 +45,7 @@ Status: done
   - Writer: OpenAI · GPT-5.6 Terra
 - [x] Step 6 — Dev install + manual QA + README: symlink `~/.config/omarchy/plugins/oma-space-launch -> repo`, `omarchy plugin enable oma-space-launch --section center`, `omarchy-shell shell rescanPlugins`; walk F1 (pill ticks), F2 (click toggles, link opens), Stale (set `expiresAt` in the past → dimmed), Launching + rollover (`--from` fixture with past `net`, then fixture without it → pill advances); README gets install/dev lines; paste results in the step commit (`README.md`) (F12)
   - Check: `omarchy plugin list --json | jq -e '.[] | select(.id == "oma-space-launch") | .enabled == true' && tests/run` (pre: exit 4; exit 127)
-  - Skills: /home/johnviklund/.claude/skills/omarchy/SKILL.md
+  - Skills: ~/.claude/skills/omarchy/SKILL.md
   - Writer: OpenAI · GPT-5.6 Terra
   - Manual QA: user passed F1 pill tick, F2 panel/link, stale dimming, and Launching-to-rollover.
 

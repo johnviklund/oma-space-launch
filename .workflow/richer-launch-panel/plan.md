@@ -43,7 +43,7 @@ Status: done
   - Writer: OpenAI · GPT-5.6 Terra
 - [x] Step 6 — Reload + manual QA + README: `omarchy-shell shell rescanPlugins`; with the old v1 cache still on disk confirm the pill leaves `Loading` within one tick (F3); `--from` fixtures into the live cache path: `ll2-exact` → three entries, Falcon 9 ×2 + Falcon Heavy art, links open; `ll2-net` → one entry, Falcon 1 shows no art; `ll2-tbd` → Starship art, TBD time; art readable in a light and a dark theme; stale dimming still covers all entries; then `--force` back to live; README's offline-check paragraph mentions the 3-launch fixtures (`README.md`) (F3, F5, F6, F9)
   - Check: `tests/run && jq -e '.schemaVersion == 2 and (.launches | length) >= 1' "${XDG_CACHE_HOME:-$HOME/.cache}/oma-space-launch/launches.json"` (pre: tests pass, `false`, exit 1)
-  - Skills: /home/johnviklund/.claude/skills/omarchy/SKILL.md
+  - Skills: ~/.claude/skills/omarchy/SKILL.md
   - Writer: OpenAI · GPT-5.6 Terra
 
 ## Coverage
